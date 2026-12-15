@@ -22,6 +22,7 @@ function renderReadingTime(article){
     (date ?? heading).insertAdjacentElement("afterend", badge);
 }
 
+/*
 const observer = new MutationObserver((mutations) => {
   for (const mutation of mutations) {
     // If a new article was added.
@@ -41,6 +42,6 @@ const observer = new MutationObserver((mutations) => {
 observer.observe(document.querySelector('devsite-content'), {
   childList: true
 });
-
+*/
 renderReadingTime(document.querySelector("article"));
 
